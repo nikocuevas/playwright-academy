@@ -457,6 +457,21 @@ await secondTab.goto('/practice/shop/orders');
 `,
         },
         {
+          kind: "text",
+          title: "Observe shared storage without a login",
+          body: [
+            "The Academy's Color theme control is a small way to see this distinction on a public page. In a disposable browser profile, select Dark, then open this very lesson in a second ordinary tab. Dark remains selected because the tabs share the origin's localStorage in that profile.",
+            "Now open the public lesson in a fresh browser context or a separate new browser profile. Expect System to be selected because no theme preference has been stored there. Check the selected control rather than the background colour: System can look dark or light depending on the environment.",
+            "If you cannot open a separate local profile, the optional exercise below uses a temporary remote Chrome desktop. A separate browser is not the same thing as two Playwright contexts in one browser; it is another way to observe that your chosen theme is not copied from the original profile. This checks one preference on one origin, not every kind of storage or process isolation.",
+          ],
+        },
+        {
+          kind: "practice",
+          href: "https://cloudbrowser.tv/browser-sandbox",
+          title: "Optional: compare with a fresh remote browser profile",
+          body: "External service. Paste this public lesson's address, choose Chrome and inspect the selected Color theme. No account is needed for a temporary guest session. Use public practice pages only, do not enter credentials or private data, and select End session when finished. A fresh local browser profile works too.",
+        },
+        {
           kind: "callout",
           tone: "warning",
           title: "Close what you create",
